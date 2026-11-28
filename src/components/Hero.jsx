@@ -33,6 +33,13 @@ export default function Hero() {
             </li>
           ))}
         </ul>
+        <div className="mt-6 flex h-24 items-end gap-2">
+          <div className="h-8 flex-1 rounded-md bg-border"></div>
+          <div className="h-12 flex-1 rounded-md bg-border"></div>
+          <div className="h-16 flex-1 rounded-md bg-accent-2"></div>
+          <div className="h-20 flex-1 rounded-md bg-accent"></div>
+          <div className="h-24 flex-1 rounded-md bg-accent"></div>
+        </div>
       </div>
     </section>
   )
