@@ -9,14 +9,14 @@
   --color-text: #12151f;
   --color-muted: #5b6274;
   --color-accent: #4066f5;
-  --color-accent-2: #2f4fd6; /* texto y enlaces: más oscuro para contrastar */
+  --color-accent-2: #2f4fd6; 
 
-  /* Tipografía, forma y ritmo */
+
   --font-display: "Space Grotesk", system-ui, sans-serif;
   --radius-card: 1.25rem;
   --spacing-seccion: 5rem;
 
-  /* BONUS: animación de entrada registrada como utilidad (animate-aparecer) */
+
   --animate-aparecer: aparecer 0.7s ease-out both;
 
   @keyframes aparecer {
@@ -31,7 +31,7 @@
   }
 }
 
-/* OSCURO (los de Kinisi) */
+/* OSCURO */
 .dark {
   --color-bg: #0a0d14;
   --color-panel: #12151f;
@@ -39,7 +39,7 @@
   --color-text: #e9ebf1;
   --color-muted: #8890a3;
   --color-accent: #4066f5;
-  --color-accent-2: #7c98ff; /* texto y enlaces: más claro para contrastar */
+  --color-accent-2: #7c98ff; 
 }
 
 html {
